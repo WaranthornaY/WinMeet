@@ -1,0 +1,416 @@
+/* ==========================================
+   Win Meet - Meeting Room
+   ========================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html,
+body{
+
+    width:100%;
+    height:100%;
+
+    overflow:hidden;
+
+    font-family:Arial, Helvetica, sans-serif;
+
+    background:#202124;
+
+    color:white;
+
+}
+
+/* ===========================
+   Header
+=========================== */
+
+header{
+
+    position:fixed;
+
+    top:0;
+    left:0;
+
+    width:100%;
+    height:70px;
+
+    background:#2b2c2f;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:0 25px;
+
+    z-index:1000;
+
+}
+
+.logo{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+    font-size:22px;
+
+    font-weight:bold;
+
+}
+
+.logo-circle{
+
+    width:42px;
+    height:42px;
+
+    background:#1A73E8;
+
+    border-radius:50%;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:20px;
+
+}
+
+.center{
+
+    color:#dadce0;
+
+}
+
+.right{
+
+    color:#dadce0;
+
+}
+
+/* ===========================
+   Main
+=========================== */
+
+main{
+
+    position:absolute;
+
+    top:70px;
+
+    bottom:90px;
+
+    left:0;
+
+    right:0;
+
+    padding:20px;
+
+    overflow:auto;
+
+}
+
+/* ===========================
+   Video Grid
+=========================== */
+
+.video-grid{
+
+    width:100%;
+    height:100%;
+
+    display:grid;
+
+    grid-template-columns:
+        repeat(auto-fit,minmax(320px,1fr));
+
+    gap:20px;
+
+}
+
+/* ===========================
+   Video Card
+=========================== */
+
+.video-card{
+
+    position:relative;
+
+    background:#3c4043;
+
+    border-radius:16px;
+
+    overflow:hidden;
+
+    min-height:260px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+
+.video-card video{
+
+    width:100%;
+    height:100%;
+
+    object-fit:cover;
+
+    background:black;
+
+}
+
+/* ===========================
+   Name Tag
+=========================== */
+
+.name-tag{
+
+    position:absolute;
+
+    left:12px;
+
+    bottom:12px;
+
+    background:rgba(0,0,0,.65);
+
+    padding:6px 12px;
+
+    border-radius:20px;
+
+    font-size:14px;
+
+}
+
+/* ===========================
+   Bottom Controls
+=========================== */
+
+footer{
+
+    position:fixed;
+
+    bottom:0;
+
+    left:0;
+
+    width:100%;
+
+    height:90px;
+
+    background:#2b2c2f;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:15px;
+
+    z-index:1000;
+
+}
+
+footer button{
+
+    width:56px;
+
+    height:56px;
+
+    border:none;
+
+    border-radius:50%;
+
+    cursor:pointer;
+
+    font-size:22px;
+
+    background:#3c4043;
+
+    color:white;
+
+    transition:.2s;
+
+}
+
+footer button:hover{
+
+    transform:scale(1.08);
+
+    background:#4d5156;
+
+}
+
+.leave{
+
+    width:120px;
+
+    border-radius:30px;
+
+    background:#EA4335;
+
+}
+
+.leave:hover{
+
+    background:#d93025;
+
+}
+
+/* ===========================
+   Chat Panel
+=========================== */
+
+#chatPanel{
+
+    position:fixed;
+
+    top:70px;
+
+    right:-360px;
+
+    width:360px;
+
+    height:calc(100% - 70px);
+
+    background:white;
+
+    color:black;
+
+    transition:.3s;
+
+    display:flex;
+
+    flex-direction:column;
+
+    box-shadow:-5px 0 15px rgba(0,0,0,.25);
+
+    z-index:999;
+
+}
+
+#chatPanel.open{
+
+    right:0;
+
+}
+
+.chat-header{
+
+    background:#1A73E8;
+
+    color:white;
+
+    padding:18px;
+
+    font-weight:bold;
+
+}
+
+#chatMessages{
+
+    flex:1;
+
+    overflow:auto;
+
+    padding:15px;
+
+}
+
+.chat-input{
+
+    display:flex;
+
+    padding:15px;
+
+    gap:10px;
+
+    border-top:1px solid #ddd;
+
+}
+
+.chat-input input{
+
+    flex:1;
+
+    height:42px;
+
+    padding:0 12px;
+
+}
+
+.chat-input button{
+
+    width:80px;
+
+}
+
+/* ===========================
+   Responsive
+=========================== */
+
+@media(max-width:900px){
+
+    .video-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+    #chatPanel{
+
+        width:100%;
+
+    }
+
+}
+
+@media(max-width:600px){
+
+    header{
+
+        padding:0 15px;
+
+    }
+
+    .center{
+
+        display:none;
+
+    }
+
+    footer{
+
+        gap:8px;
+
+    }
+
+    footer button{
+
+        width:50px;
+        height:50px;
+
+        font-size:20px;
+
+    }
+
+    .leave{
+
+        width:95px;
+
+    }
+
+}

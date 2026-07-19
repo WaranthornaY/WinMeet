@@ -1,0 +1,253 @@
+/* =========================================
+   Win Meet - Home Page
+   ========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    width: 100%;
+    height: 100%;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f8f9fa;
+    color: #202124;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+}
+
+.container {
+    flex: 1;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 40px;
+}
+
+.hero {
+    width: 100%;
+    max-width: 900px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.meeting-card {
+    width: 100%;
+    max-width: 520px;
+
+    background: white;
+
+    border-radius: 20px;
+
+    padding: 40px;
+
+    box-shadow: 0 8px 30px rgba(0, 0, 0, .08);
+}
+
+/* ==========================
+   Logo
+========================== */
+
+.logo {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+
+    gap: 18px;
+
+    margin-bottom: 35px;
+}
+
+.logo-circle {
+    width: 56px;
+    height: 56px;
+
+    background: #1A73E8;
+
+    border-radius: 50%;
+
+    color: white;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-size: 28px;
+    font-weight: bold;
+
+    flex-shrink: 0;
+}
+
+.logo h1 {
+    font-size: 34px;
+    font-weight: 700;
+    color: #202124;
+}
+
+.logo p {
+    margin-top: 4px;
+    color: #5f6368;
+    font-size: 15px;
+}
+
+/* ==========================
+   Heading
+========================== */
+
+.meeting-card h2 {
+    text-align: center;
+    margin-bottom: 28px;
+    font-size: 24px;
+}
+
+/* ==========================
+   Inputs
+========================== */
+
+.input-group {
+    display: flex;
+    flex-direction: column;
+
+    margin-bottom: 20px;
+}
+
+.input-group label {
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+
+.input-group input {
+    width: 100%;
+    height: 50px;
+
+    padding: 0 15px;
+
+    border: 1px solid #dadce0;
+    border-radius: 10px;
+
+    font-size: 16px;
+
+    outline: none;
+
+    transition: .25s;
+}
+
+.input-group input:focus {
+    border-color: #1A73E8;
+
+    box-shadow: 0 0 0 3px rgba(26, 115, 232, .15);
+}
+
+/* ==========================
+   Buttons
+========================== */
+
+.button-group {
+    display: flex;
+    gap: 15px;
+
+    margin-top: 10px;
+}
+
+.button-group button {
+    flex: 1;
+
+    height: 50px;
+
+    border: none;
+    border-radius: 10px;
+
+    cursor: pointer;
+
+    font-size: 16px;
+    font-weight: bold;
+
+    transition: .25s;
+}
+
+.primary {
+    background: #1A73E8;
+    color: white;
+}
+
+.primary:hover {
+    background: #1765cc;
+}
+
+.secondary {
+    background: #34A853;
+    color: white;
+}
+
+.secondary:hover {
+    background: #2c9348;
+}
+
+/* ==========================
+   Status
+========================== */
+
+.status {
+    margin-top: 25px;
+
+    text-align: center;
+
+    color: #5f6368;
+
+    min-height: 22px;
+}
+
+/* ==========================
+   Footer
+========================== */
+
+footer {
+    background: white;
+
+    border-top: 1px solid #e5e5e5;
+
+    padding: 18px;
+
+    text-align: center;
+
+    color: #5f6368;
+}
+
+/* ==========================
+   Responsive
+========================== */
+
+@media (max-width:700px) {
+
+    .container {
+        padding: 20px;
+    }
+
+    .meeting-card {
+        padding: 25px;
+    }
+
+    .button-group {
+        flex-direction: column;
+    }
+
+    .logo {
+        justify-content: center;
+        text-align: left;
+    }
+
+    .logo h1 {
+        font-size: 28px;
+    }
+
+}

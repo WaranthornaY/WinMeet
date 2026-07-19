@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Win Meet</title>
+
+    <link rel="stylesheet"
+          href="css/room.css">
+
+    <script type="module" src="js/room.js"></script>
+
+</head>
+
+<body>
+
+<header>
+
+    <div class="left">
+
+        <div class="logo">
+
+            <div class="logo-circle">
+                W
+            </div>
+
+            <span>
+                Win Meet
+            </span>
+
+        </div>
+
+    </div>
+
+    <div class="center">
+
+        <span id="roomCode">
+
+            Room: Loading...
+
+        </span>
+
+    </div>
+
+    <div class="right">
+
+        <span id="participantCount">
+
+            1 Participant
+
+        </span>
+
+    </div>
+
+</header>
+
+<main>
+
+    <section
+        id="videoGrid"
+        class="video-grid">
+
+        <div class="video-card">
+
+            <video
+                id="localVideo"
+                autoplay
+                muted
+                playsinline>
+
+            </video>
+
+            <div class="name-tag">
+
+                You
+
+            </div>
+
+        </div>
+
+    </section>
+
+</main>
+
+<footer>
+
+    <button id="micButton">
+
+        🎤
+
+    </button>
+
+    <button id="cameraButton">
+
+        📷
+
+    </button>
+
+    <button id="screenButton">
+
+        🖥️
+
+    </button>
+
+    <button id="chatButton">
+
+        💬
+
+    </button>
+
+    <button id="leaveButton"
+            class="leave">
+
+        Leave
+
+    </button>
+
+</footer>
+
+<div id="chatPanel">
+
+    <div class="chat-header">
+
+        Chat
+
+    </div>
+
+    <div
+        id="chatMessages">
+
+    </div>
+
+    <div class="chat-input">
+
+        <input
+            id="chatText"
+            type="text"
+            placeholder="Send a message">
+
+        <button
+            id="sendMessage">
+
+            Send
+
+        </button>
+
+    </div>
+
+</div>
+
+</body>
+
+</html>
